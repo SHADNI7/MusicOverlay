@@ -1,0 +1,12 @@
+{
+  "version": "4.2.16",
+  "runtimeExplicitAllowlist": true,
+  "userStateIncluded": false,
+  "actualUserCredentialsRead": false,
+  "noOAuthOrderSearchQueuePlayerOrNextAPIs": true,
+  "noExternalPlayback": true,
+  "vlcLocalLoopbackOnly": true,
+  "legacyStatePreserved": true,
+  "dataOnlyAlbumCover": true,
+  "testSynthetic": true
+}

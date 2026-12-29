@@ -1,0 +1,14 @@
+node_modules/
+native-build/
+payload/
+installer/build*/
+installer/qa/
+*-qa*/
+*.log
+*.pdb
+*.exe
+*.dll
+plate-state.json*
+state.json*
+.vlc-secret*
+*.lock
